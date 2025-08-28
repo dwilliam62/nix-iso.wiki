@@ -83,7 +83,7 @@ Check the [Releases](https://github.com/dwilliam62/nix-iso/releases) page for pr
 
 ### Build Your Own
 ```bash
-git clone https://github.com/dwilliam62/nix-iso.git
+git clone https://github.com/dwilliam62/nix-iso.git --depth=1 -b ddubsos-iso  ~/nix-iso 
 cd nix-iso
 ./scripts/build-iso.sh minimal  # or gnome, cosmic
 ```
