@@ -21,11 +21,11 @@ Welcome to the **nix-iso** wiki! This project provides custom NixOS ISO images w
 ### Available ISO Profiles
 
 1. **Minimal** - Lightweight CLI-only installation media
-2. **GNOME** - Full GNOME desktop environment
-3. **COSMIC** - System76's COSMIC desktop (experimental)
+2. **GNOME** - Full GNOME desktop environment (depreciated) 
+3. **COSMIC** - System76's COSMIC desktop (Recommended)
 
 All profiles include:
-- Latest Zen kernel (6.8+) with CachyOS optimizations
+- Latest Zen kernel (6.16.*) with CachyOS optimizations
 - Full filesystem support (Btrfs, bcachefs, ZFS, ext4, XFS)
 - Comprehensive recovery toolset
 - Interactive installers for each filesystem
