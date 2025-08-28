@@ -56,7 +56,7 @@ All profiles include:
 - **UEFI boot** (Legacy BIOS not supported by installers)
 - **x86_64 architecture**
 - **4GB RAM minimum** (8GB recommended for graphical profiles)
-- **20GB disk space** for installation
+- **80GB disk space** for installation
 
 ## 📚 Documentation Structure
 
