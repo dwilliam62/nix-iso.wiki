@@ -6,7 +6,6 @@
 
 Welcome to the **nix-iso** wiki! This project provides custom NixOS ISO images with cutting-edge kernel support, multiple filesystem options, and comprehensive recovery tools.
 
-- Thank to @JustAGuyLinux for building this wiki!  Amazing! 
 
 ## 🚀 Quick Links
 
