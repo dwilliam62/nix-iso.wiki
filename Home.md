@@ -126,7 +126,9 @@ Apache 2.0 - See [LICENSE](https://github.com/dwilliam62/nix-iso/blob/main/LICEN
 
 ## 🙏 Acknowledgments
 
+- Drew @JustAGuyLinux for creating this wiki 
 - NixOS community for the excellent package manager
+- JohnRTitor of the nix-iso project  [LINK](https://github.com/JohnRTitor/nix-iso)
 - Chaotic-Nyx for kernel packages
 - CachyOS for optimized kernels
 - All contributors and testers
