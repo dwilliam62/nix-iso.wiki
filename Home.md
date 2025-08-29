@@ -7,10 +7,6 @@
 Welcome to the **nix-iso** wiki! This project provides custom NixOS ISO images with cutting-edge kernel support, multiple filesystem options, and comprehensive recovery tools.
 
 
-<p align="center">
-  <img src="img/nixos-install-cosmic-gui-3.png" width="50%">
-</p>
-
 ## 🚀 Quick Links
 
 - [Installation Guide](Installation-Guide) - Step-by-step installation instructions
@@ -20,6 +16,10 @@ Welcome to the **nix-iso** wiki! This project provides custom NixOS ISO images w
 - [Recovery Tools](Recovery-Tools) - Available system recovery utilities
 - [Troubleshooting](Troubleshooting) - Common issues and solutions
 - [Development](Development) - Contributing and development workflow
+
+<p align="center">
+  <img src="img/nixos-install-cosmic-gui-3.png" width="50%">
+</p>
 
 ## 📋 Project Overview
 
