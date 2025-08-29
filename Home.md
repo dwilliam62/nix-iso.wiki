@@ -8,12 +8,6 @@ Welcome to the **nix-iso** wiki! This project provides custom NixOS ISO images w
 
 
 <p align="center">
-  <img src="img/nixos-install-cosmic-gui-1.png" width="50%">
-</p>
-<p align="center">
-  <img src="img/nixos-install-cosmic-gui-2.png" width="50%">
-</p>
-<p align="center">
   <img src="img/nixos-install-cosmic-gui-3.png" width="50%">
 </p>
 
